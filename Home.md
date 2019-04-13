@@ -28,8 +28,4 @@ _**inputDF = inputDF.toDF(*[column.lower() for column in inputDF.columns])**_
 * Time taken for test run using sample file with 100 columns is 00:00:00.091.
 * Time taken for test run using sample file with 2000 columns is 00:00:00.419.
 
-The above change has significantly improved application performance and reduced execution time. 
-
-**Conclusion:-**
-* In order to rename/convert a small number of columns in a Dataframe use withColumnRenamed functionality. 
-* In order to rename/convert many or all columns in a Dataframe use toDF API.
+The above change has significantly improved application performance and reduced its execution time. 
